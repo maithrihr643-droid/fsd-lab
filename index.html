@@ -1,19 +1,25 @@
 <html>
-    <head>
-        <title>style example</title>
-        <style>
-            body {
-                background-color:lightblue;
-                text-align:center;
-            }
-            h1 {
-                color:pink;
-            }
-           
-        </style>
-    </head>
+    <script>
+        function validateform(){
+            var name=document.myform.name.value;
+            var password=document.myform.password.value;
+            if(name==null || name=="")
+        {
+            alert("name can't be blank");
+            return false;
+        }
+        else if(password.length<6)
+        {
+            alert("password must be at least 6 characters long.");
+            return false;
+        }
+        }
+    </script>
     <body>
-        <h1>welcome</h1>
-        <p>this is a simple html style program</p>
-    </body>
+        <form name="myform" method="post" action="valid.html" onsubmit="return validateform()">
+        name:<input type="text" name="name"><br/>
+        password:<input type="password" name="password"><br/>
+        <input type="submit" value="register">
+        </form>
+        </body>
 </html>

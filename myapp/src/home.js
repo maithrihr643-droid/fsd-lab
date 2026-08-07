@@ -32,7 +32,7 @@ export default function Form()
         if(submitted)
             return(
         <div className="success">
-            <h1>user{name}successfully registered!!</h1>
+            <h1>user {name} successfully registered!!</h1>
         </div>
         );
     };
